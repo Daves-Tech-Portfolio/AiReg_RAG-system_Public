@@ -1,14 +1,18 @@
 # AI Regulatory Index
 
-[Browse the live Source Index](https://airegragsystem.vercel.app/) · [Ask the Research Agent](https://airegresearchagent.vercel.app/) · [System architecture](https://airegragsystem.vercel.app/how-it-works)
+[Browse the live Source Index](https://airegragsystem.vercel.app/) · [Ask the Research Agent](https://airegresearchagent.vercel.app/) · [How this system works](https://airegragsystem.vercel.app/how-it-works)
 
 The Index is the evidence layer for the AI Regulatory Research Agent. Its catalogue lists official publications and records their publishers, jurisdictions, dates and search coverage. The evidence API retrieves passages with their source URLs, provision locators and edition metadata.
 
 ## How it works
 
-The Index monitors registered authorities and prepares change packets for human review. After approval, the release pipeline extracts passages, computes embeddings, validates the candidate and atomically activates it. PostgreSQL and pgvector support keyword and vector retrieval. Hybrid search combines candidates from both signals within the eligible release and scope.
+The Index monitors registered authorities and prepares change packets for human review. For recurring source reviews, approval authorizes preparation and any missing embeddings, followed by validation and atomic publication. Expanded releases prepare vectors before review and revalidate the exact candidate at publication. PostgreSQL and pgvector support keyword and vector retrieval. Hybrid search combines candidates from both signals within the eligible release and scope.
 
 The [Research Agent](https://github.com/Daves-Tech-Portfolio/AiReg_Agent_Public) uses this evidence to write cited briefs. The [Evaluation Harness](https://github.com/Daves-Tech-Portfolio/AiReg_Evals_Public) checks retrieval and citation behaviour. See the [source approval design](docs/source-change-pr.md) and [source registry overview](sources/README.md).
+
+## Architecture decisions
+
+The [Index decision records](docs/architecture.md) cover shared passage and vector storage, one-review publication, and separate retrieval and synthesis qualification. The live [AgenticAF design table](https://airegragsystem.vercel.app/how-it-works#design-controls) shows the system-wide decisions, controls, and limits.
 
 ## Run locally
 
