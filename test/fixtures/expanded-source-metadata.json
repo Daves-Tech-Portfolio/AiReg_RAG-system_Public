@@ -1,0 +1,222 @@
+{
+  "sources": [
+    {
+      "id": "eu-ai-act-32024r1689-oj-en",
+      "jurisdiction": "EU",
+      "authority": "regulation",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "format": "eu-oj",
+      "title": "Synthetic test edition eu-ai-act-32024r1689-oj-en",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "region": "Europe",
+      "entity": {
+        "id": "european-union",
+        "name": "European Union"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "eu-gdpr-32016r0679-oj-en",
+      "jurisdiction": "EU",
+      "authority": "regulation",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "format": "eu-oj",
+      "title": "Synthetic test edition eu-gdpr-32016r0679-oj-en",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "region": "Europe",
+      "entity": {
+        "id": "european-union",
+        "name": "European Union"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "us-ftc-act-15-usc-45-2024",
+      "jurisdiction": "US",
+      "authority": "statute",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap2-subchapI-sec45.htm",
+      "format": "uscode-45",
+      "title": "Synthetic test edition us-ftc-act-15-usc-45-2024",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap2-subchapI-sec45.htm",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "lawsInEffectAsOf": "2025-01-06",
+      "region": "North America",
+      "entity": {
+        "id": "united-states",
+        "name": "United States Congress"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "us-fcra-15-usc-1681m-2024",
+      "jurisdiction": "US",
+      "authority": "statute",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm",
+      "format": "uscode-section",
+      "title": "Synthetic test edition us-fcra-15-usc-1681m-2024",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "lawsInEffectAsOf": "2025-01-06",
+      "region": "North America",
+      "entity": {
+        "id": "united-states",
+        "name": "United States Congress"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "sg-pdpa-2012-2026-10-16",
+      "jurisdiction": "SG",
+      "authority": "statute",
+      "canonicalUrl": "https://sso.agc.gov.sg/Act/PDPA2012?ValidDate=20261016&ViewType=Pdf",
+      "format": "sg-act-pdf",
+      "title": "Synthetic test edition sg-pdpa-2012-2026-10-16",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://sso.agc.gov.sg/Act/PDPA2012?ValidDate=20261016&ViewType=Pdf",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "region": "Asia",
+      "entity": {
+        "id": "singapore-parliament",
+        "name": "Parliament of Singapore"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "in-dpdp-act-2023-enacted",
+      "jurisdiction": "IN",
+      "authority": "statute",
+      "canonicalUrl": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "format": "in-dpdp-pdf",
+      "title": "Synthetic test edition in-dpdp-act-2023-enacted",
+      "edition": "Synthetic test edition",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      },
+      "region": "Asia",
+      "entity": {
+        "id": "india-parliament",
+        "name": "Parliament of India"
+      },
+      "language": "en",
+      "translationStatus": "original"
+    },
+    {
+      "id": "sa-pdpl-m19-m148-ar",
+      "canonicalUrl": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter",
+      "jurisdiction": "SA",
+      "format": "sa-pdpl-pdf",
+      "authority": "statute",
+      "region": "Middle East",
+      "entity": {
+        "id": "saudi-government",
+        "name": "Kingdom of Saudi Arabia"
+      },
+      "title": "Synthetic test edition sa-pdpl-m19-m148-ar",
+      "edition": "Synthetic test edition",
+      "language": "ar",
+      "translationStatus": "original",
+      "publishedOn": "2023-03-27",
+      "captureUrl": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      }
+    },
+    {
+      "id": "uk-dpa-2018-enacted",
+      "canonicalUrl": "https://www.legislation.gov.uk/ukpga/2018/12/enacted",
+      "jurisdiction": "GB",
+      "format": "uk-enacted-xml",
+      "authority": "statute",
+      "region": "Europe",
+      "entity": {
+        "id": "uk-parliament",
+        "name": "UK Parliament"
+      },
+      "title": "Synthetic test edition uk-dpa-2018-enacted",
+      "edition": "Synthetic test edition",
+      "language": "en",
+      "translationStatus": "original",
+      "publishedOn": "2018-05-23",
+      "captureUrl": "https://www.legislation.gov.uk/ukpga/2018/12/enacted",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      }
+    },
+    {
+      "id": "eu-ai-act-02024r1689-20260727-en",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "jurisdiction": "EU",
+      "format": "eu-oj",
+      "authority": "regulation",
+      "region": "Europe",
+      "entity": {
+        "id": "european-union",
+        "name": "European Union"
+      },
+      "title": "Synthetic test edition eu-ai-act-02024r1689-20260727-en",
+      "edition": "Synthetic test edition",
+      "language": "en",
+      "translationStatus": "original",
+      "publishedOn": "2024-07-12",
+      "captureUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "file": "synthetic-fixture",
+      "bytes": 1234,
+      "sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": {
+        "article": 1
+      }
+    }
+  ]
+}

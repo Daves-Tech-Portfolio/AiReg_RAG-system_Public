@@ -1,0 +1,50 @@
+name: Foundation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/index_dev
+      DATABASE_MIGRATION_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/index_dev
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: docker compose up -d --wait
+      - run: npm run db:migrate
+      - run: npm run db:migrate
+      - run: npm run test:storage
+      - run: npm run test:review-storage
+      - run: npm run test:release-storage
+      - run: node scripts/review-packets-storage-check.mjs
+      - run: node scripts/source-pr-storage-check.mjs
+      - run: docker compose exec -T postgres createdb -U index_dev expanded_release_test
+      - run: node --test test/expanded-release.test.mjs
+        env:
+          AIREG_EXPANDED_RELEASE_TEST_DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/expanded_release_test
+      - run: docker compose exec -T postgres createdb -U index_dev expanded_search_test
+      - run: node --test test/expanded-search-storage.test.mjs
+        env:
+          AIREG_EXPANDED_SEARCH_TEST_DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/expanded_search_test
+      - run: docker compose exec -T postgres createdb -U index_dev expanded_fusion_test
+      - run: node --test test/hybrid-fusion-storage.test.mjs
+        env:
+          AIREG_HYBRID_FUSION_TEST_DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/expanded_fusion_test
+      - run: docker compose exec -T postgres createdb -U index_dev expanded_han_test
+      - run: node --test test/han-lexical-storage.test.mjs
+        env:
+          AIREG_HAN_LEXICAL_TEST_DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/expanded_han_test
+      - run: docker compose exec -T postgres createdb -U index_dev expanded_locator_test
+      - run: node --test test/exact-locator-storage.test.mjs
+        env:
+          AIREG_EXACT_LOCATOR_TEST_DATABASE_URL: postgresql://index_dev:index_dev@127.0.0.1:55432/expanded_locator_test
+      - if: always()
+        run: docker compose down -v

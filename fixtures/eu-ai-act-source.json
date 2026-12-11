@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "fixture_pack": "eu-ai-act-oj-en-foundation-v1",
+  "source": {
+    "celex": "32024R1689",
+    "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+    "jurisdiction": "EU",
+    "language": "en",
+    "publisher": "Publications Office of the European Union",
+    "authority_type": "binding_legislation",
+    "authority_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+    "snapshot_url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1",
+    "document_version": "32024R1689-oj-en-2024-07-12",
+    "version_type": "original_official_journal",
+    "publication_date": "2024-07-12",
+    "entry_into_force_date": "2024-08-01",
+    "default_application_date": "2026-08-02",
+    "snapshot_date_utc": "2026-12-09",
+    "format": "xhtml",
+    "bytes": 1262391,
+    "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+    "raw_path": "raw/eu-ai-act-oj-eng.html"
+  },
+  "reuse": {
+    "policy_url": "https://op.europa.eu/en/web/about-us/legal-notices/publications-office-of-the-european-union-copyright",
+    "status": "raw_redistribution_review_pending",
+    "notes": "The Publications Office notice licenses its EU-owned editorial content under CC BY 4.0 and directs users to publication-specific terms for publications and its copyright contact for CELLAR reuse. Keep the full source in protected local storage, omit it from Git, attribute the European Union and the official source, and verify terms before redistribution."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "celex": "32026R1744",
+  "version": "32026R1744-oj-en-2026-07-24",
+  "authority_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+  "publication_date": "2026-07-24",
+  "entry_into_force_date": "2026-07-27",
+  "url": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.03/DOC_1",
+  "bytes": 351287,
+  "sha256": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db",
+  "expected_payload_sha256": "724b4335e8fafefcbf4703f5d54490437d6222ff3fbf66b25bc4411017b014f1",
+  "index_version": "eu-ai-act-selected-snapshot-2026-07-27"
+}

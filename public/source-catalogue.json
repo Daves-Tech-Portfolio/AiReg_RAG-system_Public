@@ -1,0 +1,725 @@
+{
+  "sources": [
+    {
+      "id": "eu-ai-act-32024r1689-oj-en",
+      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "publishedOn": "2024-07-12",
+      "releasedVersion": "32024R1689-oj-en-2024-07-12"
+    },
+    {
+      "id": "eu-ai-act-02024r1689-20260727-en",
+      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act) · English consolidation",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "English EUR-Lex consolidation as at 27 July 2026 (documentation)",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "editionDate": "2026-07-27",
+      "language": "en"
+    },
+    {
+      "id": "eu-gdpr-32016r0679-oj-en",
+      "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition, OJ L 119, p. 1",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "publishedOn": "2016-05-04"
+    },
+    {
+      "id": "us-ftc-act-15-usc-45-2024",
+      "title": "15 U.S.C. § 45 (FTC Act Section 5)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap2-subchapI-sec45.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "eu-dsa-32022r2065-oj-en",
+      "title": "Regulation (EU) 2022/2065 (Digital Services Act)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng",
+      "publishedOn": "2022-10-27"
+    },
+    {
+      "id": "eu-data-act-32023r2854-oj-en",
+      "title": "Regulation (EU) 2023/2854 (Data Act)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+      "publishedOn": "2023-12-22"
+    },
+    {
+      "id": "eu-nis2-32022l2555-oj-en",
+      "title": "Directive (EU) 2022/2555 (NIS2 Directive)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "directive",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
+      "publishedOn": "2022-12-27"
+    },
+    {
+      "id": "eu-cra-32024r2847-oj-en",
+      "title": "Regulation (EU) 2024/2847 (Cyber Resilience Act)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
+      "publishedOn": "2024-11-20"
+    },
+    {
+      "id": "eu-product-liability-32024l2853-oj-en",
+      "title": "Directive (EU) 2024/2853 (Product Liability Directive)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "directive",
+      "issuer": "European Union",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj/eng",
+      "publishedOn": "2024-11-18"
+    },
+    {
+      "id": "us-coppa-15-usc-6501-2024",
+      "title": "15 U.S.C. § 6501 (COPPA definitions)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6501.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "us-coppa-15-usc-6502-2024",
+      "title": "15 U.S.C. § 6502 (COPPA collection and use of personal information)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap91-sec6502.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "us-fcra-15-usc-1681m-2024",
+      "title": "15 U.S.C. § 1681m (FCRA duties of users of consumer reports)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIII-sec1681m.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "us-ecoa-15-usc-1691-2024",
+      "title": "15 U.S.C. § 1691 (ECOA prohibited discrimination and adverse-action notices)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap41-subchapIV-sec1691.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "us-title-vii-42-usc-2000e-2-2024",
+      "title": "42 U.S.C. § 2000e-2 (Title VII unlawful employment practices)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "statute",
+      "issuer": "United States Congress",
+      "edition": "2024 annual United States Code",
+      "canonicalUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap21-subchapVI-sec2000e-2.htm",
+      "editionDate": "2024-12-31",
+      "lawsInEffectAsOf": "2025-01-06"
+    },
+    {
+      "id": "uk-dpa-2018-enacted",
+      "title": "Data Protection Act 2018 (selected sections)",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "statute",
+      "issuer": "UK Parliament",
+      "edition": "UK Public General Act 2018 c.12, as enacted",
+      "canonicalUrl": "https://www.legislation.gov.uk/ukpga/2018/12/enacted",
+      "publishedOn": "2018-05-23"
+    },
+    {
+      "id": "uk-duaa-2025-enacted",
+      "title": "Data (Use and Access) Act 2025 (selected sections)",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "statute",
+      "issuer": "UK Parliament",
+      "edition": "UK Public General Act 2025 c.18, as enacted",
+      "canonicalUrl": "https://www.legislation.gov.uk/ukpga/2025/18/enacted",
+      "publishedOn": "2025-06-19"
+    },
+    {
+      "id": "sg-pdpa-2012-2026-10-16",
+      "title": "Personal Data Protection Act 2012 (selected Singapore provisions)",
+      "jurisdiction": "SG",
+      "region": "Asia",
+      "authority": "statute",
+      "issuer": "Parliament of Singapore",
+      "edition": "2020 Revised Edition, official publisher’s informal consolidation in force from 16 October 2026",
+      "canonicalUrl": "https://sso.agc.gov.sg/Act/PDPA2012?ValidDate=20261016&ViewType=Pdf",
+      "lawsInEffectAsOf": "2026-10-16"
+    },
+    {
+      "id": "intl-coe-ai-convention-225-2024",
+      "title": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
+      "jurisdiction": "INTL",
+      "region": "International",
+      "authority": "treaty",
+      "issuer": "Council of Europe",
+      "edition": "Council of Europe Treaty Series No. 225, authentic English text as opened for signature",
+      "canonicalUrl": "https://rm.coe.int/1680afae3c",
+      "publishedOn": "2024-09-05"
+    },
+    {
+      "id": "cn-cac-genai-interim-2023",
+      "title": "Interim Measures for the Management of Generative Artificial Intelligence Services",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "administrative_measures",
+      "issuer": "Cyberspace Administration of China and co-issuing authorities",
+      "edition": "Official Chinese joint order No. 15",
+      "canonicalUrl": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "publishedOn": "2023-07-13",
+      "language": "zh-CN"
+    },
+    {
+      "id": "jp-ppc-appi-tentative-2020",
+      "title": "Amended Act on the Protection of Personal Information (PPC tentative translation)",
+      "jurisdiction": "JP",
+      "region": "Asia",
+      "authority": "statute_translation",
+      "issuer": "Personal Information Protection Commission, Japan",
+      "edition": "June 2020 tentative translation of the amended APPI",
+      "canonicalUrl": "https://www.ppc.go.jp/files/pdf/APPI_english.pdf",
+      "publishedOn": "2020-06-12",
+      "language": "en",
+      "translationStatus": "official_publisher_tentative_translation_japanese_controls"
+    },
+    {
+      "id": "ae-pdpl-federal-decree-45-2021",
+      "title": "Federal Decree by Law No. (45) of 2021 Concerning the Protection of Personal Data",
+      "jurisdiction": "AE",
+      "region": "Middle East",
+      "authority": "statute_translation",
+      "issuer": "United Arab Emirates Federal Government",
+      "edition": "Official UAE legislation portal English translation, selected articles",
+      "canonicalUrl": "https://uaelegislation.gov.ae/en/legislations/1972",
+      "publishedOn": "2021-09-26",
+      "language": "en",
+      "translationStatus": "official_publisher_translation_arabic_controls"
+    },
+    {
+      "id": "au-oaic-app11-guidance-2025",
+      "title": "Australian Privacy Principles guidelines, Chapter 11: Security of personal information",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "regulator_guidance",
+      "issuer": "Office of the Australian Information Commissioner",
+      "edition": "Official APP 11 guidance updated 3 October 2025, paragraphs 11.1–11.48",
+      "canonicalUrl": "https://www.oaic.gov.au/privacy/australian-privacy-principles/australian-privacy-principles-guidelines/chapter-11-app-11-security-of-personal-information",
+      "publishedOn": "2025-10-03",
+      "language": "en"
+    },
+    {
+      "id": "nist-ai-rmf-1-0-2023",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "voluntary_framework",
+      "issuer": "National Institute of Standards and Technology",
+      "edition": "NIST AI 100-1, January 2023, Core functions",
+      "canonicalUrl": "https://doi.org/10.6028/NIST.AI.100-1",
+      "publishedOn": "2023-01-26",
+      "language": "en"
+    },
+    {
+      "id": "sa-pdpl-m19-m148-ar",
+      "title": "Saudi Personal Data Protection Law",
+      "jurisdiction": "SA",
+      "region": "Middle East",
+      "authority": "statute",
+      "issuer": "Kingdom of Saudi Arabia",
+      "edition": "Original Arabic text, Royal Decree M/19 as amended by Royal Decree M/148, selected articles",
+      "canonicalUrl": "https://dgp.sdaia.gov.sa/wps/portal/pdp/knowledgecenter",
+      "publishedOn": "2023-03-27",
+      "language": "ar"
+    },
+    {
+      "id": "in-dpdp-act-2023-enacted",
+      "title": "Digital Personal Data Protection Act, 2023 (selected sections as enacted)",
+      "jurisdiction": "IN",
+      "region": "Asia",
+      "authority": "statute",
+      "issuer": "Parliament of India",
+      "edition": "Gazette of India Extraordinary, Act No. 22 of 2023, as enacted",
+      "canonicalUrl": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "publishedOn": "2023-08-11",
+      "language": "en"
+    },
+    {
+      "id": "eu-dora-32022r2554-oj-en",
+      "title": "Regulation (EU) 2022/2554 (Digital Operational Resilience Act)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "regulation",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng",
+      "language": "en",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "Publications Office of the European Union",
+      "publishedOn": "2022-12-27"
+    },
+    {
+      "id": "eu-ccd2-32023l2225-oj-en",
+      "title": "Directive (EU) 2023/2225 (Consumer Credit Directive)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "directive",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/dir/2023/2225/oj/eng",
+      "language": "en",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "Publications Office of the European Union",
+      "publishedOn": "2023-10-30"
+    },
+    {
+      "id": "eu-crd-02011l0083-20260927-en",
+      "title": "Directive 2011/83/EU (Consumer Rights Directive)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "directive",
+      "edition": "English consolidation dated 2026-09-27",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/dir/2011/83/2026-09-27/eng",
+      "language": "en",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "Publications Office of the European Union",
+      "editionDate": "2026-09-27",
+      "lawsInEffectAsOf": "2026-09-27"
+    },
+    {
+      "id": "eu-eecc-32018l1972-oj-en",
+      "title": "Directive (EU) 2018/1972 (European Electronic Communications Code)",
+      "jurisdiction": "EU",
+      "region": "Europe",
+      "authority": "directive",
+      "edition": "Original English Official Journal edition",
+      "canonicalUrl": "https://eur-lex.europa.eu/eli/dir/2018/1972/oj/eng",
+      "language": "en",
+      "sectors": [
+        "telecom"
+      ],
+      "issuer": "Publications Office of the European Union",
+      "publishedOn": "2018-12-17"
+    },
+    {
+      "id": "uk-dmcca-2024-enacted",
+      "title": "Digital Markets, Competition and Consumers Act 2024",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "statute",
+      "edition": "UK Public General Act as enacted",
+      "canonicalUrl": "https://www.legislation.gov.uk/ukpga/2024/13/enacted",
+      "language": "en",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "The National Archives",
+      "publishedOn": "2024-05-24"
+    },
+    {
+      "id": "us-ecfr-12-1002-9-20261209",
+      "title": "12 CFR § 1002.9 (Notifications (Regulation B))",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "regulation",
+      "edition": "eCFR editorial compilation current through 2026-12-09",
+      "canonicalUrl": "https://www.ecfr.gov/on/2026-12-09/title-12/section-1002.9",
+      "language": "en",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "Office of the Federal Register and Government Publishing Office",
+      "lawsInEffectAsOf": "2026-12-09"
+    },
+    {
+      "id": "us-ecfr-16-435-2-20261209",
+      "title": "16 CFR § 435.2 (Mail, Internet, or Telephone Order Merchandise Rule)",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "regulation",
+      "edition": "eCFR editorial compilation current through 2026-12-09",
+      "canonicalUrl": "https://www.ecfr.gov/on/2026-12-09/title-16/section-435.2",
+      "language": "en",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "Office of the Federal Register and Government Publishing Office",
+      "lawsInEffectAsOf": "2026-12-09"
+    },
+    {
+      "id": "us-ecfr-47-64-1200-20261209",
+      "title": "47 CFR § 64.1200 (Delivery restrictions (FCC))",
+      "jurisdiction": "US",
+      "region": "North America",
+      "authority": "regulation",
+      "edition": "eCFR editorial compilation current through 2026-12-09",
+      "canonicalUrl": "https://www.ecfr.gov/on/2026-12-09/title-47/section-64.1200",
+      "language": "en",
+      "sectors": [
+        "telecom"
+      ],
+      "issuer": "Office of the Federal Register and Government Publishing Office",
+      "lawsInEffectAsOf": "2026-12-09"
+    },
+    {
+      "id": "au-apra-cps230-2026",
+      "title": "Prudential Standard CPS 230 Operational Risk Management",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "regulation",
+      "edition": "Official English edition · F2026L00475",
+      "canonicalUrl": "https://www.legislation.gov.au/F2026L00475/asmade/text",
+      "language": "en",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "Federal Register of Legislation",
+      "lawsInEffectAsOf": "2026-07-01",
+      "editionDate": "2026-07-01"
+    },
+    {
+      "id": "au-electronic-transactions-act-20251205",
+      "title": "Electronic Transactions Act 1999",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "statute",
+      "edition": "Official English edition · C2026C00011 C04",
+      "canonicalUrl": "https://www.legislation.gov.au/C2004A00553/2025-12-05/text",
+      "language": "en",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "Federal Register of Legislation",
+      "lawsInEffectAsOf": "2025-12-05",
+      "editionDate": "2025-12-05"
+    },
+    {
+      "id": "au-telecommunications-act-vol2-20261027",
+      "title": "Telecommunications Act 1997",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "statute",
+      "edition": "Official English edition · C2026C00487 C118",
+      "canonicalUrl": "https://www.legislation.gov.au/C2004A05145/2026-10-27/text",
+      "language": "en",
+      "sectors": [
+        "telecom"
+      ],
+      "issuer": "Federal Register of Legislation",
+      "lawsInEffectAsOf": "2026-10-27",
+      "editionDate": "2026-10-27"
+    },
+    {
+      "id": "cn-commercial-bank-law-2015",
+      "title": "中华人民共和国商业银行法",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Chinese edition · 2c909fdd678bf17901678bf7eba9086b",
+      "canonicalUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf7eba9086b",
+      "language": "zh-CN",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "National People’s Congress National Database of Laws and Regulations",
+      "lawsInEffectAsOf": "2015-10-01",
+      "editionDate": "2015-10-01"
+    },
+    {
+      "id": "cn-ecommerce-law-2019",
+      "title": "中华人民共和国电子商务法",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Chinese edition · 2c909fdd678bf17901678bf8af050b81",
+      "canonicalUrl": "https://flk.npc.gov.cn/detail?id=2c909fdd678bf17901678bf8af050b81",
+      "language": "zh-CN",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "National People’s Congress National Database of Laws and Regulations",
+      "lawsInEffectAsOf": "2019-01-01",
+      "editionDate": "2019-01-01"
+    },
+    {
+      "id": "cn-anti-telecom-fraud-law-2022",
+      "title": "中华人民共和国反电信网络诈骗法",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Chinese edition · ff80818182cf5c220182fd54401023d6",
+      "canonicalUrl": "https://flk.npc.gov.cn/detail?id=ff80818182cf5c220182fd54401023d6",
+      "language": "zh-CN",
+      "sectors": [
+        "telecom"
+      ],
+      "issuer": "National People’s Congress National Database of Laws and Regulations",
+      "lawsInEffectAsOf": "2022-12-01",
+      "editionDate": "2022-12-01"
+    },
+    {
+      "id": "jp-financial-instruments-exchange-act-20261130",
+      "title": "金融商品取引法",
+      "jurisdiction": "JP",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Japanese edition · 323AC0000000025_20261130_505AC0000000079",
+      "canonicalUrl": "https://laws.e-gov.go.jp/law/323AC0000000025/323AC0000000025_20261130_505AC0000000079",
+      "language": "ja",
+      "sectors": [
+        "finance"
+      ],
+      "issuer": "e-Gov Law Search",
+      "lawsInEffectAsOf": "2026-11-30",
+      "editionDate": "2026-11-30"
+    },
+    {
+      "id": "jp-specified-commercial-transactions-act-20260812",
+      "title": "特定商取引に関する法律",
+      "jurisdiction": "JP",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Japanese edition · 351AC0000000057_20260812_508AC0000000064",
+      "canonicalUrl": "https://laws.e-gov.go.jp/law/351AC0000000057/351AC0000000057_20260812_508AC0000000064",
+      "language": "ja",
+      "sectors": [
+        "ecommerce"
+      ],
+      "issuer": "e-Gov Law Search",
+      "lawsInEffectAsOf": "2026-08-12",
+      "editionDate": "2026-08-12"
+    },
+    {
+      "id": "jp-telecommunications-business-act-20260527",
+      "title": "電気通信事業法",
+      "jurisdiction": "JP",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Japanese edition · 359AC0000000086_20260527_507AC0000000046",
+      "canonicalUrl": "https://laws.e-gov.go.jp/law/359AC0000000086/359AC0000000086_20260527_507AC0000000046",
+      "language": "ja",
+      "sectors": [
+        "telecom"
+      ],
+      "issuer": "e-Gov Law Search",
+      "lawsInEffectAsOf": "2026-05-27",
+      "editionDate": "2026-05-27"
+    },
+    {
+      "id": "cn-cac-recommender-2022",
+      "title": "Provisions on the Administration of Algorithmic Recommendations in Internet Information Services",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "administrative_measures",
+      "edition": "Official Chinese edition · 2022-03-01",
+      "canonicalUrl": "https://www.cac.gov.cn/2022-01/04/c_1642894606364259.htm",
+      "language": "zh-CN",
+      "sectors": [
+        "ecommerce",
+        "employment"
+      ],
+      "issuer": "Cyberspace Administration of China",
+      "lawsInEffectAsOf": "2022-03-01",
+      "editionDate": "2022-03-01"
+    },
+    {
+      "id": "cn-pipl-2021",
+      "title": "Personal Information Protection Law of the People’s Republic of China",
+      "jurisdiction": "CN",
+      "region": "Asia",
+      "authority": "statute",
+      "edition": "Official Chinese edition · 2021-11-01",
+      "canonicalUrl": "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm",
+      "language": "zh-CN",
+      "sectors": [
+        "finance",
+        "ecommerce",
+        "telecom"
+      ],
+      "issuer": "Cyberspace Administration of China",
+      "lawsInEffectAsOf": "2021-11-01",
+      "editionDate": "2021-11-01"
+    },
+    {
+      "id": "au-spam-act-20160310",
+      "title": "Spam Act 2003",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "statute",
+      "edition": "Official English compilation · C2016C00614 C10",
+      "sectors": [
+        "telecom"
+      ],
+      "language": "en",
+      "canonicalUrl": "https://www.legislation.gov.au/C2004A01214/2016-03-10/text",
+      "editionDate": "2016-03-10",
+      "lawsInEffectAsOf": "2016-03-10",
+      "issuer": "Federal Register of Legislation"
+    },
+    {
+      "id": "au-consumer-law-20261027",
+      "title": "Competition and Consumer Act 2010, Schedule 2, Australian Consumer Law",
+      "jurisdiction": "AU",
+      "region": "Oceania",
+      "authority": "statute",
+      "edition": "Official English compilation · C2026C00486 C168",
+      "sectors": [
+        "ecommerce"
+      ],
+      "language": "en",
+      "canonicalUrl": "https://www.legislation.gov.au/C2004A00109/2026-10-27/text",
+      "editionDate": "2026-10-27",
+      "lawsInEffectAsOf": "2026-10-27",
+      "issuer": "Federal Register of Legislation"
+    },
+    {
+      "id": "uk-pecr-20261210",
+      "title": "Privacy and Electronic Communications (EC Directive) Regulations 2003",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulation",
+      "edition": "Dated revised legislation · 10 December 2026",
+      "sectors": [
+        "telecom"
+      ],
+      "language": "en",
+      "canonicalUrl": "https://www.legislation.gov.uk/uksi/2003/2426/2026-12-10",
+      "editionDate": "2026-12-10",
+      "lawsInEffectAsOf": "2026-12-10",
+      "issuer": "The National Archives"
+    },
+    {
+      "id": "uk-fsma-s19-20261210",
+      "title": "Financial Services and Markets Act 2000, section 19",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "statute",
+      "edition": "Dated revised legislation · 10 December 2026",
+      "sectors": [
+        "finance"
+      ],
+      "language": "en",
+      "canonicalUrl": "https://www.legislation.gov.uk/ukpga/2000/8/section/19/2026-12-10",
+      "editionDate": "2026-12-10",
+      "lawsInEffectAsOf": "2026-12-10",
+      "issuer": "The National Archives"
+    },
+    {
+      "id": "uk-fca-consumer-duty-publisher",
+      "title": "FCA Consumer Duty",
+      "issuer": "FCA",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulator_guidance",
+      "edition": "Publisher collection containing rules and guidance",
+      "canonicalUrl": "https://www.fca.org.uk/firms/consumer-duty",
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "id": "uk-fca-ai-financial-services-publisher",
+      "title": "FCA artificial intelligence in financial services",
+      "issuer": "FCA",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulator_guidance",
+      "edition": "Publisher AI material",
+      "canonicalUrl": "https://www.fca.org.uk/firms/ai-financial-services",
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "id": "uk-pra-ss123-publisher",
+      "title": "PRA SS1/23 · Model risk management principles for banks",
+      "issuer": "Bank of England / PRA",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulator_guidance",
+      "edition": "Publisher page with current and historical versions",
+      "canonicalUrl": "https://www.bankofengland.co.uk/prudential-regulation/publication/2023/may/model-risk-management-principles-for-banks-ss",
+      "sectors": [
+        "finance"
+      ]
+    },
+    {
+      "id": "uk-cma-price-transparency-publisher",
+      "title": "CMA209 · Price transparency",
+      "issuer": "Competition and Markets Authority",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulator_guidance",
+      "edition": "Official final guidance",
+      "canonicalUrl": "https://www.gov.uk/government/publications/price-transparency-cma209",
+      "sectors": [
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "uk-ofcom-general-conditions-publisher",
+      "title": "Ofcom General Conditions of Entitlement",
+      "issuer": "Ofcom",
+      "jurisdiction": "GB",
+      "region": "Europe",
+      "authority": "regulation",
+      "edition": "Publisher page with legal instruments, amendments and guidance",
+      "canonicalUrl": "https://www.ofcom.org.uk/phones-and-broadband/accessibility/general-conditions-of-entitlement",
+      "sectors": [
+        "telecom"
+      ]
+    }
+  ]
+}

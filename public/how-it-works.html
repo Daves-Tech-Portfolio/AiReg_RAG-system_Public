@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how the Research Agent uses official evidence and how the system handles access, updates, cost and recovery.">
+  <title>How this system works · Regulatory Research Agent</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/how-it-works.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="bar">
+    <nav class="shell system-page nav" aria-label="Applications">
+      <a class="brand product-brand" href="https://airegresearchagent.vercel.app/" aria-label="Regulatory Research Agent chat"><span>Regulatory Research <strong>Agent</strong></span></a>
+      <a href="/">Source Index</a>
+    </nav>
+  </header>
+  <main id="main" class="shell system-page">
+    <section class="system-intro" aria-labelledby="title">
+      <h1 id="title">How this system works.</h1>
+      <p>See how the Research Agent retrieves official passages and uses them to ground a brief, and how approved sources become searchable.</p>
+      <a href="#design-controls">Design decisions and controls</a>
+    </section>
+
+    <section class="system-board" aria-labelledby="architecture">
+      <header class="board-heading">
+        <h2 id="architecture">Retrieval-augmented generation (RAG)</h2>
+        <ul class="flow-legend" aria-label="Connector legend">
+          <li class="read-flow">Research request</li>
+          <li class="return-flow">Evidence and findings</li>
+          <li class="publish-flow">Source publication</li>
+        </ul>
+      </header>
+
+      <div class="architecture-map">
+        <span class="boundary boundary-agent" aria-hidden="true">Research Agent · Vercel</span>
+        <span class="boundary boundary-index" aria-hidden="true">Regulatory Index</span>
+
+        <section class="map-flow" aria-labelledby="research-flow">
+          <h3 id="research-flow" class="flow-heading research-heading">Research path <small>Hosted backend · read only</small></h3>
+
+          <article class="map-node browser-node">
+            <h4>Research interface</h4>
+            <p>Scenario, jurisdiction and relevant date</p>
+          </article>
+          <div class="exchange user-exchange">
+            <span class="wire read-flow to-right">Scenario</span>
+            <span class="wire return-flow to-left">Cited brief</span>
+          </div>
+          <article class="map-node agent-node">
+            <span class="node-owner">Research Agent · Vercel</span>
+            <h4>LangGraph workflow</h4>
+            <p>Scope the question and retrieve official passages. When model commentary is enabled, use those passages as context and cite the evidence in the brief.</p>
+          </article>
+          <div class="exchange evidence-exchange">
+            <span class="wire read-flow to-right">Scoped hybrid or lexical query</span>
+            <span class="wire return-flow to-left">Passages + citations</span>
+          </div>
+          <article class="map-node api-node">
+            <span class="node-owner">Regulatory Index</span>
+            <span class="node-platform">Vercel</span>
+            <h4>Evidence API</h4>
+            <p>Rank passages from the active release. Return the text, source, locator and edition.</p>
+            <code>index.evidence.v1</code>
+          </article>
+          <div class="exchange store-exchange">
+            <span class="wire read-flow to-bottom">Search terms or query vector</span>
+            <span class="wire return-flow to-top">Ranked passages</span>
+          </div>
+          <article class="map-node store-node" id="evidence-store">
+            <h4>Evidence store</h4>
+            <p>PostgreSQL + pgvector</p>
+            <small>Versioned text chunks, embedding vectors and release history</small>
+          </article>
+          <aside class="retrieval-modes" aria-labelledby="retrieval-title">
+            <h4 id="retrieval-title">How the Index retrieves evidence</h4>
+            <dl>
+              <div><dt>Keyword search</dt><dd>Search by terms and provision references. Also used if compatible embeddings are unavailable.</dd></div>
+              <div><dt>Vector and hybrid</dt><dd>Hybrid is the Agent default. WrangleAI embeds the query, pgvector finds similar chunks, and hybrid combines keyword and vector ranks.</dd></div>
+            </dl>
+          </aside>
+        </section>
+
+        <section class="map-flow" aria-labelledby="publication-flow">
+          <h3 id="publication-flow" class="flow-heading publication-heading">Source publication path <small>Approved writes</small></h3>
+          <article class="map-node publishers-node">
+            <h4>Official publishers</h4>
+            <p>New or changed editions from registered authorities</p>
+          </article>
+          <div class="exchange packet-exchange"><span class="wire publish-flow to-right">Index drafts change packet</span></div>
+          <article class="map-node gate-node">
+            <h4>GitHub owner review</h4>
+            <p>Approve the exact change packet and source checksums</p>
+          </article>
+          <div class="exchange approval-exchange"><span class="wire publish-flow to-right">One approval</span></div>
+          <article class="map-node worker-node">
+            <span class="node-owner">Regulatory Index</span>
+            <span class="node-platform">GitHub Actions</span>
+            <h4>Release pipeline</h4>
+            <p>Extract provision-level chunks, generate embeddings with WrangleAI, and validate the release</p>
+          </article>
+          <div class="exchange release-exchange">
+            <a class="wire publish-flow to-top" href="#evidence-store">Publish chunks and vectors</a>
+          </div>
+        </section>
+      </div>
+      <p class="map-caption">The Agent sends live questions to the backend and builds its brief from retrieved passages. A failed source validation leaves the current release active.</p>
+    </section>
+
+    <section class="system-evidence" aria-labelledby="primary-source-rag">
+      <h2 id="primary-source-rag">Why primary-source RAG helps</h2>
+      <p>A general chatbot can answer from its training or search the wider web. This Agent starts by retrieving relevant passages from a curated index of primary sources, including legislation and guidance published by the responsible authorities.</p>
+      <p>Those passages give the model evidence to work from. The brief links to the official text and identifies the edition used, so you can check whether it supports the answer. If the Index is missing a source or the passages leave a question open, the Agent can flag the gap.</p>
+    </section>
+
+    <section class="system-controls" aria-labelledby="design-controls">
+      <h2 id="design-controls">Design decisions and controls</h2>
+      <p class="system-status">The table uses the <a href="https://agenticaf.io/framework-overview">AgenticAF Well-Architected Framework</a> to explain how the system handles everyday use and what happens when it reaches a limit.</p>
+      <p class="controls-hint">Scroll the table to see all columns.</p>
+      <div class="controls-scroll" role="region" aria-label="Design decisions and controls table" tabindex="0">
+        <table class="controls-table">
+          <thead>
+            <tr><th scope="col">AgenticAF pillar</th><th scope="col">Design decision</th><th scope="col">Controls and limits</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Autonomy &amp; Outcome Governance</th>
+              <td>Give the Agent a narrow job. It finds and explains evidence for the user's question.</td>
+              <td>A person approves the exact source change before publication. If a question is unclear or evidence is missing, the Agent asks for detail or explains the gap. The reader decides what to do next.</td>
+            </tr>
+            <tr>
+              <th scope="row">Security Architecture</th>
+              <td>Separate research access from publishing authority.</td>
+              <td>The Agent reads approved evidence. Access to saved research is limited to its owner, and public progress messages omit private operational details.</td>
+            </tr>
+            <tr>
+              <th scope="row">Reliability</th>
+              <td>Use a curated index of versioned primary sources. Link each finding to the official text and edition used.</td>
+              <td>Validation happens before a new source release goes live. A failed check leaves the current release active, and an earlier release can be restored.</td>
+            </tr>
+            <tr>
+              <th scope="row">Performance Efficiency</th>
+              <td>Retrieve a small set of official passages by keyword and meaning to ground the model’s response.</td>
+              <td>If search by meaning is unavailable, the system can use keywords. That keeps research available and may miss passages that use different wording.</td>
+            </tr>
+            <tr>
+              <th scope="row">Operational Excellence</th>
+              <td>Test changes through repeatable release workflows. Use WrangleAI traces to follow research stages, timings and model usage.</td>
+              <td>Automated checks cover access, citations and recovery. Operators can use private traces to investigate slow or failed runs.</td>
+            </tr>
+            <tr>
+              <th scope="row">Cost Optimization</th>
+              <td>Set limits on public requests, conversation length and model use.</td>
+              <td>When request limits are reached, tell the user when to try again. If a model spending limit pauses summaries, show any official evidence already found.</td>
+            </tr>
+            <tr>
+              <th scope="row">Sustainability</th>
+              <td>Avoid repeating work when the sources stay the same.</td>
+              <td>Compare editions before processing changes and serve recorded examples without another model call. The <a href="https://wrangleai.com/emission-estimator">WrangleAI Emission Estimator</a> uses AI usage data to estimate emissions for model comparisons and planning.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="system-status">Search covers the source editions marked searchable in the Index. Check the official publisher for the latest version before relying on a brief.</p>
+      <a href="/">Browse sources and their status</a>
+    </section>
+  </main>
+  <footer class="shell system-page footer page-footer">
+      <a class="footer-link" href="/how-it-works" aria-current="page">How this system works</a>
+      <span class="brand-credit">Powered by  <strong>WrangleAI</strong></span>
+  </footer>
+</body>
+</html>

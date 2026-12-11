@@ -1,0 +1,160 @@
+{
+  "contract": "index.source_change_replay.v1",
+  "mode": "recorded_fixture",
+  "live": false,
+  "label": "Source-change replay · simulation",
+  "notice": "The official documents, excerpts' locators and dates were checked against the pinned Official Journal snapshots. Investigation, decision, promotion and rollback are illustrative fixture events. This replay records no real approval and changes no Index release.",
+  "captureDate": "2026-12-09",
+  "candidate": {
+    "celex": "32026R1744",
+    "subject": "32024R1689",
+    "relationship": "amends",
+    "officialPublicationDate": "2026-07-24",
+    "effectiveDate": "2026-07-27",
+    "reviewDisposition": "pending_operator_review"
+  },
+  "sources": {
+    "original": {
+      "version": "32024R1689-oj-en-2024-07-12",
+      "authorityUrl": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+      "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+    },
+    "amendment": {
+      "version": "32026R1744-oj-en-2026-07-24",
+      "authorityUrl": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+      "sha256": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db"
+    },
+    "discoveryNotice": {
+      "url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1/xml/object?decoding=en",
+      "sha256": "fb1e622c0b918ae1f9f3b406edd95367d9ad1eff7dc6552190bcac10ad423ad0"
+    }
+  },
+  "claims": [
+    {
+      "id": "literacy-before",
+      "kind": "paraphrase",
+      "text": "The original Article 4 requires providers and deployers to take measures, to their best extent, to ensure sufficient AI literacy for relevant staff and others operating and using AI on their behalf, considering their background, the context of use and the people affected.",
+      "citations": [
+        {"source": "original", "provision": "Article 4", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_4"}
+      ]
+    },
+    {
+      "id": "literacy-after",
+      "kind": "paraphrase",
+      "text": "Replacement Article 4(1) requires providers and deployers to take measures to support the development of AI literacy and explicitly says they do not have to guarantee a specific level for any individual. Paragraphs 2 and 3 cover support by the Commission and Member States and recommendations from the Board.",
+      "citations": [
+        {"source": "amendment", "provision": "Article 1(5), replacement Article 4", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#004"}
+      ]
+    },
+    {
+      "id": "early-application-before",
+      "kind": "paraphrase",
+      "text": "The original Article 113(a) sets 2 February 2025 for application of Chapters I and II.",
+      "citations": [
+        {"source": "original", "provision": "Article 113, third paragraph, point (a)", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113"}
+      ]
+    },
+    {
+      "id": "early-application-after",
+      "kind": "paraphrase",
+      "text": "Replacement Article 113(a) keeps 2 February 2025 for Chapters I and II generally and gives 2 December 2026 to the specified Article 5 provisions. It does not give that December date to Article 4.",
+      "citations": [
+        {"source": "amendment", "provision": "Article 1(40)(a), replacement Article 113(a)", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#art_1"}
+      ]
+    },
+    {
+      "id": "general-date-retained",
+      "kind": "paraphrase",
+      "text": "The general application date in the second paragraph of the original Article 113 is 2 August 2026. Article 1(40) amends the third paragraph rather than changing that general date.",
+      "citations": [
+        {"source": "original", "provision": "Article 113, second paragraph", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113"},
+        {"source": "amendment", "provision": "Article 1(40)", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#art_1"}
+      ]
+    },
+    {
+      "id": "amendment-entry-date",
+      "kind": "date_calculation",
+      "text": "The amending regulation was published on 24 July 2026. Its own Article 4 sets entry into force on the third day after publication, 27 July 2026.",
+      "citations": [
+        {"source": "amendment", "provision": "Official Journal publication heading", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"},
+        {"source": "amendment", "provision": "Article 4, entry into force and application", "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#art_4"}
+      ]
+    }
+  ],
+  "comparison": [
+    {"provision": "art_4", "beforeClaim": "literacy-before", "afterClaim": "literacy-after"},
+    {"provision": "art_113/a", "beforeClaim": "early-application-before", "afterClaim": "early-application-after"}
+  ],
+  "timeline": [
+    {
+      "id": "discover",
+      "execution": "fixture",
+      "title": "Discover the official amendment",
+      "summary": "The original regulation's CELLAR work notice links three equivalent identifiers for one amending work.",
+      "evidence": ["discoveryNotice"],
+      "state": {"candidate": "pending_review", "activeRelease": "replay-original"}
+    },
+    {
+      "id": "verify",
+      "execution": "fixture",
+      "title": "Verify the English Official Journal document",
+      "summary": "Verify the source, publication and effective date, and identify the two affected provisions in the selected Index scope.",
+      "evidence": ["amendment-entry-date", "literacy-after", "early-application-after"],
+      "state": {"candidate": "pending_review", "activeRelease": "replay-original"}
+    },
+    {
+      "id": "stage",
+      "execution": "fixture",
+      "title": "Stage a restricted before-and-after packet",
+      "summary": "The candidate text is visible in the authorized review packet. The searchable fixture release still points to the original wording.",
+      "evidence": ["literacy-before", "literacy-after", "early-application-before", "early-application-after", "general-date-retained"],
+      "state": {"candidate": "pending_review", "activeRelease": "replay-original"}
+    },
+    {
+      "id": "investigate",
+      "execution": "fixture",
+      "title": "Research Agent prepares a read-only review brief",
+      "summary": "Compare the replaced passages, cite each official text and distinguish the amendment's entry date from the general application date. The agent returns the packet for human review.",
+      "evidence": ["literacy-before", "literacy-after", "early-application-after", "amendment-entry-date", "general-date-retained"],
+      "state": {"candidate": "pending_review", "activeRelease": "replay-original"}
+    },
+    {
+      "id": "human-decision",
+      "execution": "simulated",
+      "title": "Simulated human approval",
+      "summary": "A fictional operator checks the date and cited passages and accepts the two replacements for the replay fixture.",
+      "decision": {"actor": "fictional reviewer", "action": "approve_fixture", "actualAuthority": false},
+      "evidence": ["literacy-after", "early-application-after", "amendment-entry-date"],
+      "state": {"candidate": "approved_in_replay", "activeRelease": "replay-original"}
+    },
+    {
+      "id": "promote",
+      "execution": "simulated",
+      "title": "Simulated fixture promotion",
+      "summary": "The rehearsal moves its index pointer to the selected amendment release. Earlier historical queries continue referencing the original edition.",
+      "evidence": ["amendment-entry-date"],
+      "state": {"candidate": "approved_in_replay", "activeRelease": "replay-amended"}
+    },
+    {
+      "id": "historical-check",
+      "execution": "simulated",
+      "title": "Compare a historical and an amended-date query",
+      "summary": "The rehearsal checks the original wording on 26 July and the replacement wording from 27 July 2026.",
+      "evidence": ["literacy-before", "literacy-after", "amendment-entry-date"],
+      "state": {"candidate": "approved_in_replay", "activeRelease": "replay-amended"}
+    },
+    {
+      "id": "rollback",
+      "execution": "simulated",
+      "title": "Simulated operational rollback",
+      "summary": "The rehearsal restores the prior release pointer while preserving the amended snapshot for audit. A pointer rollback is an operational action, not evidence of a change in law.",
+      "evidence": [],
+      "state": {"candidate": "approved_in_replay", "activeRelease": "replay-original"}
+    }
+  ],
+  "historicalChecks": [
+    {"asOf": "2026-07-26", "release": "replay-original", "claim": "literacy-before"},
+    {"asOf": "2026-07-27", "release": "replay-amended", "claim": "literacy-after"}
+  ],
+  "scopeLimit": "The comparison covers the selected Article 4 and Article 113(a) changes. It does not claim to summarize every amendment or decide the obligations of a particular operator."
+}

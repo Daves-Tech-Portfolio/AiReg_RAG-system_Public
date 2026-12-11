@@ -1,0 +1,69 @@
+{
+  "edition": "32024R1689-oj-en-2024-07-12",
+  "links": {
+    "art_2/10": [
+      [
+        "definition",
+        "art_3/4"
+      ]
+    ],
+    "art_4": [
+      [
+        "commencement",
+        "art_113/a"
+      ],
+      [
+        "default date",
+        "art_113/default"
+      ]
+    ],
+    "art_6/2": [
+      [
+        "exception",
+        "art_6/3"
+      ]
+    ],
+    "art_6/3": [
+      [
+        "follow-up duty",
+        "art_6/4"
+      ]
+    ],
+    "art_12/2": [
+      [
+        "retention duty",
+        "art_26/5"
+      ]
+    ],
+    "art_14/4": [
+      [
+        "parent context",
+        "art_14/1"
+      ]
+    ],
+    "art_16/c": [
+      [
+        "cross-reference",
+        "art_17/2"
+      ]
+    ],
+    "art_26/5": [
+      [
+        "logging capability",
+        "art_12/1"
+      ]
+    ],
+    "art_26/6": [
+      [
+        "logging capability",
+        "art_12/1"
+      ]
+    ],
+    "art_27/1": [
+      [
+        "existing assessment",
+        "art_27/4"
+      ]
+    ]
+  }
+}

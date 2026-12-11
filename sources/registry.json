@@ -1,0 +1,10 @@
+{
+  "profile": "official-text-blocks-v1",
+  "purpose": "Empty portfolio registry. The live service manages source editions separately.",
+  "sources": [],
+  "monitor": {},
+  "discovery": {
+    "eu": "https://publications.europa.eu/webapi/rdf/sparql",
+    "us": "https://www.federalregister.gov/api/v1/documents.json"
+  }
+}

@@ -1,0 +1,29 @@
+:root { --canvas: #faf9fc; --ink: #201d28; --muted: #5b5568; --line: #e4dfed; }
+.catalogue .hero { padding-top: clamp(2.9rem, 7vw, 5rem); }
+.catalogue h1 { font-size: clamp(3.35rem, 8vw, 6.25rem); line-height: .98; letter-spacing: -.075em; }
+.catalogue .hero p { max-width: 39rem; margin-top: 1rem; }
+.coverage-summary { background: #f3eefb; }
+.coverage-summary h2 { font-size: 1.2rem; }
+.coverage-summary p:last-child { margin-bottom: 0; }
+.catalogue-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin-top: 1.35rem; }
+.catalogue-status { color: var(--muted); font-size: .93rem; margin: 1.1rem .2rem .65rem; }
+.source-list { display: grid; gap: .7rem; margin: 0; padding: 0; list-style: none; }
+.source-list li { min-width: 0; }
+.source-card { overflow-wrap: anywhere; }
+.source-publisher { display: inline-block; margin-top: .75rem; font-size: .9rem; font-weight: 650; }
+.source-record > summary { display: block; position: relative; padding-right: 2rem; cursor: pointer; list-style: none; }
+.source-record > summary::-webkit-details-marker { display: none; }
+.source-record > summary::after { content: '+'; position: absolute; right: .1rem; top: 0; font-size: 1.5rem; font-weight: 500; color: var(--accent); line-height: 1; }
+.source-record[open] > summary::after { content: '−'; }
+.source-heading { display: block; font-size: clamp(1.1rem, 3vw, 1.28rem); font-weight: 680; line-height: 1.25; letter-spacing: -.025em; }
+.source-summary { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; color: var(--muted); font-size: .9rem; margin-top: .35rem; }
+.source-state { display: inline-flex; padding: .12rem .55rem; border-radius: 2rem; background: #f0eafa; color: #5127a7; font-size: .79rem; font-weight: 660; }
+.source-state[data-state='searchable'] { background: #e6f3ea; color: #195b3d; }
+.source-meta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1.1rem; margin: 1rem 0; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .92rem; }
+.source-meta dd { margin: .12rem 0 0; color: var(--muted); }
+.source-record .hint { margin-bottom: .8rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 40rem) {
+  .catalogue-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+  .source-meta { grid-template-columns: 1fr; gap: .52rem; }
+}

@@ -1,0 +1,29 @@
+# AI Regulatory Index
+
+[Browse the live Source Index](https://airegragsystem.vercel.app/) · [Ask the Research Agent](https://airegresearchagent.vercel.app/) · [System architecture](https://airegragsystem.vercel.app/how-it-works)
+
+The Index is the evidence layer for the AI Regulatory Research Agent. Its catalogue lists official publications and records their publishers, jurisdictions, dates and search coverage. The evidence API retrieves passages with their source URLs, provision locators and edition metadata.
+
+## How it works
+
+The Index monitors registered authorities and prepares change packets for human review. After approval, the release pipeline extracts passages, computes embeddings, validates the candidate and atomically activates it. PostgreSQL and pgvector support keyword and vector retrieval. Hybrid search combines candidates from both signals within the eligible release and scope.
+
+The [Research Agent](https://github.com/Daves-Tech-Portfolio/AiReg_Agent_Public) uses this evidence to write cited briefs. The [Evaluation Harness](https://github.com/Daves-Tech-Portfolio/AiReg_Evals_Public) checks retrieval and citation behaviour. See the [source approval design](docs/source-change-pr.md) and [source registry overview](sources/README.md).
+
+## Run locally
+
+Use Node.js 24. The unit suite uses fixture inputs. Docker with Compose adds a disposable pgvector database for ingestion and retrieval checks.
+
+```sh
+npm ci
+npm test
+cp .env.example .env
+docker compose up -d --wait
+npm run db:migrate
+npm run test:storage
+npm run dev
+```
+
+Open [the local catalogue](http://127.0.0.1:3000/). The fixture storage check exercises ingestion and retrieval. The live corpus and scheduled publication are managed in the deployed service. See the [CI workflow](.github/workflows/foundation.yml) for release, rollback and expanded retrieval checks.
+
+Source references identify the original publisher and edition. See [source notices](SOURCE-NOTICES.md).

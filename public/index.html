@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the official sources, editions and evidence coverage behind the AI Regulatory Index.">
+  <title>Source Index · AI Regulatory Research</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/catalogue.css">
+  <script type="module" src="/catalogue.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to source catalogue</a>
+  <header class="bar">
+    <nav class="shell nav" aria-label="Applications">
+      <a class="brand product-brand" href="https://airegresearchagent.vercel.app/" aria-label="AI Regulatory Research Agent home">AI Regulatory <span>Research</span></a>
+      <a href="https://airegresearchagent.vercel.app/">Research chat</a>
+    </nav>
+  </header>
+  <main id="main" class="shell catalogue">
+    <section class="hero" aria-labelledby="title">
+      <h1 id="title">Source Index</h1>
+      <p>Explore the official publications behind our regulatory research. Check who issued each source, which edition we catalogued, and whether the Index currently searches it.</p>
+    </section>
+    <section class="panel coverage-summary" aria-labelledby="coverage-title">
+      <h2 id="coverage-title">Search coverage</h2>
+      <p id="release-note">Checking the released Index edition…</p>
+      <p class="hint">A publication or edition date describes the source. Confirm commencement, amendments and applicability with the issuing authority.</p>
+    </section>
+    <section class="source-section" aria-labelledby="sources-title">
+      <h2 id="sources-title" class="visually-hidden">Browse sources</h2>
+      <form class="panel catalogue-filters" id="filters" aria-label="Filter sources">
+        <div><label for="catalogue-market">Jurisdiction</label><select id="catalogue-market"><option value="">All jurisdictions</option></select></div>
+        <div><label for="catalogue-coverage">Coverage</label><select id="catalogue-coverage"><option value="">All sources</option><option value="searchable">Available to search</option><option value="qualification">Publisher access</option></select></div>
+      </form>
+      <p id="sources-status" class="catalogue-status" role="status">Loading the source catalogue…</p>
+      <ul id="source-list" class="source-list"></ul>
+      <noscript><p class="hint">Enable JavaScript to browse the catalogue, or <a href="/source-catalogue.json">open the source metadata</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer page-footer">
+    <span class="brand-credit">Powered by <strong>WrangleAI</strong></span>
+    <a class="footer-link" href="/how-it-works">How this system works</a>
+  </footer>
+</body>
+</html>

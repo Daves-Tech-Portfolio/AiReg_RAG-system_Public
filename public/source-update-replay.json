@@ -1,0 +1,37 @@
+{
+  "source": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+  "steps": [
+    {
+      "title": "Discover the official amendment",
+      "summary": "The original regulation's CELLAR work notice links three equivalent identifiers for one amending work."
+    },
+    {
+      "title": "Verify the English Official Journal document",
+      "summary": "Verify the source, publication and effective date, and identify the two affected provisions in the selected Index scope."
+    },
+    {
+      "title": "Stage a restricted before-and-after packet",
+      "summary": "The candidate text is visible in the authorized review packet. The searchable fixture release still points to the original wording."
+    },
+    {
+      "title": "Research Agent prepares a read-only review brief",
+      "summary": "Compare the replaced passages, cite each official text and distinguish the amendment's entry date from the general application date. The agent returns the packet for human review."
+    },
+    {
+      "title": "Simulated human approval",
+      "summary": "A fictional operator checks the date and cited passages and accepts the two replacements for the replay fixture."
+    },
+    {
+      "title": "Simulated fixture promotion",
+      "summary": "The rehearsal moves its index pointer to the selected amendment release. Earlier historical queries continue referencing the original edition."
+    },
+    {
+      "title": "Compare a historical and an amended-date query",
+      "summary": "The rehearsal checks the original wording on 26 July and the replacement wording from 27 July 2026."
+    },
+    {
+      "title": "Simulated operational rollback",
+      "summary": "The rehearsal restores the prior release pointer while preserving the amended snapshot for audit. A pointer rollback is an operational action, not evidence of a change in law."
+    }
+  ]
+}

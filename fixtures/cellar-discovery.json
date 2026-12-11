@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "fixture": "cellar-discovery-foundation-v1",
+  "observed_on": "2026-12-09",
+  "provenance": [
+    {
+      "uri": "https://publications.europa.eu/resource/celex/32024R1689",
+      "sha256": "00c59d1f8741d153f4ba8f11e42e95f9ca28fdb0f3733d5920ce1179cc2cd826"
+    },
+    {
+      "uri": "https://publications.europa.eu/resource/oj/L_202601744",
+      "sha256": "a38e0e4ff11cdcc0ca533fac0940a3e6672ae20325f55ec8a79a035c91b0a014"
+    }
+  ],
+  "known_celex": [
+    "32024R1689"
+  ],
+  "observations": [
+    {
+      "celex": "32024R1689",
+      "url": "https://publications.europa.eu/resource/celex/32024R1689"
+    },
+    {
+      "celex": "32026R1744",
+      "url": "https://publications.europa.eu/resource/oj/L_202601744",
+      "relationship": "amends",
+      "subject": "32024R1689"
+    },
+    {
+      "celex": "32026R1744",
+      "url": "https://publications.europa.eu/resource/celex/32026R1744",
+      "relationship": "amends",
+      "subject": "32024R1689"
+    }
+  ],
+  "expected": {
+    "known": 1,
+    "duplicates": 1,
+    "pending_review": [
+      "32026R1744"
+    ],
+    "publishable": []
+  },
+  "scope": "Normalised test observations from reciprocal official CELLAR metadata. English text could not be fetched and no legal change or applicability conclusion has been reviewed."
+}

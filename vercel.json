@@ -1,0 +1,64 @@
+{
+  "rewrites": [
+    {
+      "source": "/how-it-works",
+      "destination": "/how-it-works.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/search.html",
+      "destination": "https://airegresearchagent.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/search",
+      "destination": "https://airegresearchagent.vercel.app/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/how-it-works",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/answer.js": {
+      "maxDuration": 45
+    },
+    "api/refresh.js": {
+      "maxDuration": 240
+    }
+  }
+}

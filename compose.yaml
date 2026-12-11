@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: index_dev
+      POSTGRES_PASSWORD: index_dev
+      POSTGRES_DB: index_dev
+    ports:
+      - "127.0.0.1:${INDEX_DB_PORT:-55432}:5432"
+    volumes:
+      - index-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U index_dev -d index_dev"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+volumes:
+  index-data:

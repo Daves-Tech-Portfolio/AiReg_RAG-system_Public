@@ -1,0 +1,145 @@
+{
+  "contract": "index.candidate_manifest.v1",
+  "scope": {
+    "jurisdiction": "EU",
+    "language": "en"
+  },
+  "releases": [
+    {
+      "version": "32024R1689-oj-en-2024-07-12",
+      "checksum": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a",
+      "checksumMethod": "official_snapshot_sha256",
+      "indexEffectiveFrom": "2024-07-12",
+      "documentTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+      "source": {
+        "celex": "32024R1689",
+        "version": "32024R1689-oj-en-2024-07-12",
+        "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+        "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+        "publishedOn": "2024-07-12",
+        "entryIntoForce": "2024-08-01",
+        "snapshot": {
+          "url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1",
+          "bytes": 1262391,
+          "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+        }
+      },
+      "discovery": null,
+      "passages": [
+        {
+          "provision": "art_4",
+          "title": "AI literacy",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_4",
+          "appliesFrom": "2025-02-02",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "a000da620ed8e126907f4d9336d9e884bc2cdd781b3d0802b7bcbc410f69027a"
+        },
+        {
+          "provision": "art_113/entry-into-force",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113",
+          "appliesFrom": "2024-08-01",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "7521c32a90f5ee981042548d552a96206956fd9a1b9c292a5454ee68610371f8"
+        },
+        {
+          "provision": "art_113/default",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113",
+          "appliesFrom": "2026-08-02",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "d84de11a084926a49c435b80c07c303e11fbbcb6114fcbc53ac9b55f8fe1ad8a"
+        },
+        {
+          "provision": "art_113/a",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113",
+          "appliesFrom": "2025-02-02",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "495ecfb3db50f82fddaf4f4d2c5eb8527c9eb213b13faf236d926db7babefeb9"
+        }
+      ]
+    },
+    {
+      "version": "eu-ai-act-selected-snapshot-2026-07-27",
+      "checksum": "71f1712dae017d29688819bbdc05b76ac06dab35958b10975e3f48a98c72db94",
+      "checksumMethod": "selected_release_v1_json_sha256",
+      "indexEffectiveFrom": "2026-07-27",
+      "documentTitle": "Selected EU AI Act scope as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+      "source": {
+        "celex": "32026R1744",
+        "version": "32026R1744-oj-en-2026-07-24",
+        "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+        "publishedOn": "2026-07-24",
+        "entryIntoForce": "2026-07-27",
+        "snapshot": {
+          "url": "https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.03/DOC_1",
+          "bytes": 351287,
+          "sha256": "9d754652b867722807e4219c85912ce354233e58a1b4eb8c7752b4d1922993db"
+        }
+      },
+      "discovery": {
+        "subject": "32024R1689",
+        "relationship": "amends",
+        "baseVersion": "32024R1689-oj-en-2024-07-12",
+        "effectiveDateCitation": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#art_4",
+        "changeSetSha256": "724b4335e8fafefcbf4703f5d54490437d6222ff3fbf66b25bc4411017b014f1",
+        "changedProvisions": [
+          "art_4",
+          "art_113/a"
+        ]
+      },
+      "passages": [
+        {
+          "provision": "art_4",
+          "title": "AI literacy",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#004",
+          "appliesFrom": "2026-07-27",
+          "evidenceVersion": "32026R1744-oj-en-2026-07-24",
+          "evidenceTitle": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+          "evidencePublishedOn": "2026-07-24",
+          "textSha256": "f734013bbb9422897db08e11b7f8d2587c3900efc61ed494d1b74b834f2d2090"
+        },
+        {
+          "provision": "art_113/entry-into-force",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113",
+          "appliesFrom": "2024-08-01",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "7521c32a90f5ee981042548d552a96206956fd9a1b9c292a5454ee68610371f8"
+        },
+        {
+          "provision": "art_113/default",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng#art_113",
+          "appliesFrom": "2026-08-02",
+          "evidenceVersion": "32024R1689-oj-en-2024-07-12",
+          "evidenceTitle": "Regulation (EU) 2024/1689 of the European Parliament and of the Council",
+          "evidencePublishedOn": "2024-07-12",
+          "textSha256": "d84de11a084926a49c435b80c07c303e11fbbcb6114fcbc53ac9b55f8fe1ad8a"
+        },
+        {
+          "provision": "art_113/a",
+          "title": "Entry into force and application",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng#art_1",
+          "appliesFrom": "2026-07-27",
+          "evidenceVersion": "32026R1744-oj-en-2026-07-24",
+          "evidenceTitle": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+          "evidencePublishedOn": "2026-07-24",
+          "textSha256": "36c436ffd39fed3dcae78c62b03b9590974ea8a57846d7b199b598dc0468430a"
+        }
+      ]
+    }
+  ]
+}

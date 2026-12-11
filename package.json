@@ -1,0 +1,33 @@
+{
+  "name": "ai-regulatory-index",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/server.mjs",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
+    "test": "node --test",
+    "test:storage": "node --env-file-if-exists=.env scripts/storage-check.mjs",
+    "ingest": "node --env-file-if-exists=.env scripts/ingest.mjs",
+    "source:review": "node --env-file-if-exists=.env scripts/source-review.mjs",
+    "test:review-storage": "node --env-file-if-exists=.env scripts/review-storage-check.mjs",
+    "index:release": "node --env-file-if-exists=.env scripts/index-release.mjs",
+    "test:release-storage": "node --env-file-if-exists=.env scripts/release-storage-check.mjs",
+    "index:stage-amendment": "node --env-file-if-exists=.env scripts/stage-amendment.mjs"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/exporter-trace-otlp-proto": "0.302.0",
+    "@opentelemetry/resources": "3.1.2",
+    "@opentelemetry/sdk-trace": "3.1.2",
+    "@vercel/functions": "3.12.2",
+    "parse5": "8.1.1",
+    "pg": "8.16.3",
+    "saxes": "6.0.0"
+  },
+  "devDependencies": {
+    "js-tiktoken": "1.0.21"
+  }
+}
