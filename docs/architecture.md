@@ -72,3 +72,7 @@ for source-dependent checks. Inspect publisher, edition and locator in returned
 evidence. Consult the Source Index for production availability. Revisit when
 blind scenario results expose recall gaps, unsupported claims, or unacceptable
 latency or cost.
+
+## Boundary with Agent session data
+
+The Index stores versioned evidence and its release metadata. The Agent owns research sessions, access expiry and cleanup. See the [live walkthrough](https://airegragsystem.vercel.app/how-it-works#session-data) and the [Agent retention decision](https://github.com/Daves-Tech-Portfolio/AiReg_Agent_Public/blob/main/docs/architecture.md#agt-adr-05--keep-hosted-research-state-for-one-session).

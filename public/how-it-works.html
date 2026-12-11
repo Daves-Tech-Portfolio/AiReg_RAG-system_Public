@@ -131,8 +131,8 @@
             </tr>
             <tr>
               <th scope="row">Security Architecture</th>
-              <td>Separate research access from publishing authority.</td>
-              <td>The Agent reads approved evidence. Access to saved research is limited to its owner, and public progress messages omit private operational details.</td>
+              <td>Keep research session data temporary and separate source publishing authority.</td>
+              <td>The Agent reads approved evidence. Only the session owner can access saved research, which expires within one hour. Public progress messages omit private operational details.</td>
             </tr>
             <tr>
               <th scope="row">Reliability</th>
@@ -147,7 +147,7 @@
             <tr>
               <th scope="row">Operational Excellence</th>
               <td>Test changes through repeatable release workflows. Use WrangleAI traces to follow research stages, timings and model usage.</td>
-              <td>Automated checks cover access, citations and recovery. Operators can use private traces to investigate slow or failed runs.</td>
+              <td>Automated checks cover access, citations and recovery. A scheduled job clears expired research. Operators use securely held logs and monitoring metadata to investigate failures.</td>
             </tr>
             <tr>
               <th scope="row">Cost Optimization</th>
@@ -164,6 +164,11 @@
       </div>
       <p class="system-status">Search covers the source editions marked searchable in the Index. Check the official publisher for the latest version before relying on a brief.</p>
       <a href="/">Browse sources and their status</a>
+    </section>
+    <section class="system-controls" aria-labelledby="session-data">
+      <h2 id="session-data">Research session data</h2>
+      <p>Your question, follow-up answers and brief are saved temporarily so the Agent can continue your session. Access expires within one hour. A cleanup job runs every 15 minutes and retries any busy runs on a later sweep.</p>
+      <p>Operational logs and monitoring metadata are kept securely for reliability and troubleshooting. Your browser creates the PDF and saves it to your device.</p>
     </section>
   </main>
   <footer class="shell system-page footer page-footer">
