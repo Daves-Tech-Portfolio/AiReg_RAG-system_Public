@@ -42,7 +42,7 @@
 
           <article class="map-node browser-node">
             <h4>Research interface</h4>
-            <p>Scenario, jurisdiction and relevant date</p>
+            <p>Question or company website, market and relevant date</p>
           </article>
           <div class="exchange user-exchange">
             <span class="wire read-flow to-right">Scenario</span>
@@ -51,7 +51,7 @@
           <article class="map-node agent-node">
             <span class="node-owner">Research Agent · Vercel</span>
             <h4>LangGraph workflow</h4>
-            <p>Scope the question and retrieve official passages. When model commentary is enabled, use those passages as context and cite the evidence in the brief.</p>
+            <p>Gather business context when given a website, clarify the scope and retrieve official passages for a cited brief.</p>
           </article>
           <div class="exchange evidence-exchange">
             <span class="wire read-flow to-right">Scoped hybrid or lexical query</span>
@@ -108,6 +108,13 @@
       <p class="map-caption">The Agent sends live questions to the backend and builds its brief from retrieved passages. A failed source validation leaves the current release active.</p>
     </section>
 
+    <section class="system-evidence" aria-labelledby="company-research">
+      <h2 id="company-research">From a company website to a research brief</h2>
+      <p>Ask a question or ask the Agent to assess a company using its public website. The Agent reads a limited set of first-party pages to identify relevant business activities and reported markets. It can ask you to confirm how the company uses AI and who is affected.</p>
+      <p>The website provides business context. The Regulatory Index supplies the official passages used to support the regulatory findings. The Agent searches by keyword or by keyword and meaning, then checks its executive brief against that evidence. The downloadable PDF includes the official links, available quotations and questions still open.</p>
+      <p>Explore the hypothetical Google and Tesco UK reports under <a href="https://airegresearchagent.vercel.app/#recorded-examples">See example research reports</a>. They open without a live research run.</p>
+    </section>
+
     <section class="system-evidence" aria-labelledby="primary-source-rag">
       <h2 id="primary-source-rag">Why primary-source RAG helps</h2>
       <p>A general chatbot can answer from its training or search the wider web. This Agent starts by retrieving relevant passages from a curated index of primary sources, including legislation and guidance published by the responsible authorities.</p>
@@ -152,12 +159,12 @@
             <tr>
               <th scope="row">Cost Optimization</th>
               <td>Set limits on public requests, conversation length and model use.</td>
-              <td>When request limits are reached, tell the user when to try again. If a model spending limit pauses summaries, show any official evidence already found.</td>
+              <td>Tell the user when to try again after a request limit. If the model is unavailable, reaches its budget or cannot produce a brief supported by the evidence, explain what happened and withhold the company executive PDF.</td>
             </tr>
             <tr>
               <th scope="row">Sustainability</th>
               <td>Avoid repeating work when the sources stay the same.</td>
-              <td>Compare editions before processing changes and serve recorded examples without another model call. The <a href="https://wrangleai.com/emission-estimator">WrangleAI Emission Estimator</a> uses AI usage data to estimate emissions for model comparisons and planning.</td>
+              <td>Compare editions before processing changes and serve prepared examples without a model call. The <a href="https://wrangleai.com/emission-estimator">WrangleAI Emission Estimator</a> uses AI usage data to estimate emissions for model comparisons and planning.</td>
             </tr>
           </tbody>
         </table>
