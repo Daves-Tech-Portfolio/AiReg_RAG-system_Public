@@ -134,9 +134,16 @@
           </tbody>
         </table>
       </div>
-      <p>Recall measures how many labelled provisions appeared in the top five or ten results. MRR rewards placing the first relevant provision nearer the top.</p>
-      <p>Vector led on all three metrics in this run. In the six scored questions that named an article, all three modes ranked the expected provision first. Hybrid is the demo default because it combines keyword and meaning signals for the range of questions people can ask.</p>
-      <p>The scores describe provision retrieval on one English-language release with labels written by one person and awaiting owner review. The live Index covers more sources and includes sector ranking changes. A separate evaluation on a pinned expanded release would test which mode works best across markets and sectors. Generated briefs need their own checks for evidence support and usefulness.</p>
+      <h3>Why these scores matter</h3>
+      <ul>
+        <li><strong>Recall@5</strong> asks how much of the expected evidence is in the first five results. Finding the key passages early helps the Agent write a focused brief from a short list of sources.</li>
+        <li><strong>Recall@10</strong> asks how much of that evidence turns up when the search looks five results further down. This matters when a question spans several provisions and a useful passage may sit below the first five.</li>
+        <li><strong>MRR@10</strong> asks how high the first expected passage appears. First place earns full credit, second place earns half, and a miss outside the first ten earns zero. A higher score means the search tends to surface a useful starting point sooner.</li>
+      </ul>
+      <h3>Why we chose Hybrid for the demo</h3>
+      <p>A user might ask for “Article 19”, ask “How long should we keep AI logs?”, or put both in the same question. Keyword search can match terms and references. Vector search can find passages that use different words for the same idea. Hybrid combines the two rankings so both kinds of match can contribute to the evidence the Agent sees.</p>
+      <p>Vector led on all three metrics in this run. On the six scored questions that named an article, every mode ranked the expected provision first. Hybrid is our design choice for mixed questions. We need a comparison on the broader corpus to see which mode works best there.</p>
+      <p>The scores describe provision retrieval on one English-language release with labels written by one person and awaiting owner review. The live Index covers more sources and includes sector ranking changes. Generated briefs need their own checks for evidence support and usefulness.</p>
     </section>
 
     <section class="system-controls" aria-labelledby="design-controls">
