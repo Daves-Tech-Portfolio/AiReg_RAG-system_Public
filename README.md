@@ -8,7 +8,7 @@ The Index is the evidence layer for the AI Regulatory Research Agent. Its catalo
 
 The Index monitors registered authorities and prepares change packets for human review. For recurring source reviews, approval authorizes preparation and any missing embeddings, followed by validation and atomic publication. Expanded releases prepare vectors before review and revalidate the exact candidate at publication. PostgreSQL and pgvector support keyword and vector retrieval. Hybrid search combines candidates from both signals within the eligible release and scope.
 
-The [Research Agent](https://github.com/Daves-Tech-Portfolio/AiReg_Agent_Public) uses this evidence to write cited briefs. The [Evaluation Harness](https://github.com/Daves-Tech-Portfolio/AiReg_Evals_Public) checks retrieval and citation behaviour. See the [source approval design](docs/source-change-pr.md) and [source registry overview](sources/README.md).
+The [Research Agent](https://github.com/Daves-Tech-Portfolio/AiReg_Agent_Public) uses this evidence to write cited briefs. The [retrieval benchmark](https://airegragsystem.vercel.app/how-it-works#retrieval-benchmark) shows how the three search modes performed on a pinned release. See the [source approval design](docs/source-change-pr.md) and [source registry overview](sources/README.md).
 
 ## Architecture decisions
 

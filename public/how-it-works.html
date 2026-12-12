@@ -121,6 +121,24 @@
       <p>Those passages give the model evidence to work from. The brief links to the official text and identifies the edition used, so you can check whether it supports the answer. If the Index is missing a source or the passages leave a question open, the Agent can flag the gap.</p>
     </section>
 
+    <section class="system-evidence" aria-labelledby="retrieval-benchmark">
+      <h2 id="retrieval-benchmark">What we measured</h2>
+      <p>On 11 December 2026 we compared search modes on one pinned release of the original English EU AI Act with 410 passages and text-embedding-3-small, using the <a href="https://github.com/Daves-Tech-Portfolio/AiReg_RAG-system_Public/commit/a210b30441563a528add3dc11c4a587375682e6f">pinned Index revision</a>. Of 34 labelled questions, 28 counted towards the ranking scores. All three modes passed the six separate checks for questions outside the release scope.</p>
+      <div class="controls-scroll" role="region" aria-label="Retrieval benchmark results" tabindex="0">
+        <table class="controls-table">
+          <thead><tr><th scope="col">Search mode</th><th scope="col">Recall@5</th><th scope="col">Recall@10</th><th scope="col">MRR@10</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Keyword</th><td>0.768</td><td>0.804</td><td>0.612</td></tr>
+            <tr><th scope="row">Vector</th><td>0.929</td><td>1.000</td><td>0.731</td></tr>
+            <tr><th scope="row">Hybrid</th><td>0.911</td><td>0.929</td><td>0.705</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Recall measures how many labelled provisions appeared in the top five or ten results. MRR rewards placing the first relevant provision nearer the top.</p>
+      <p>Vector led on all three metrics in this run. In the six scored questions that named an article, all three modes ranked the expected provision first. Hybrid is the demo default because it combines keyword and meaning signals for the range of questions people can ask.</p>
+      <p>The scores describe provision retrieval on one English-language release with labels written by one person and awaiting owner review. The live Index covers more sources and includes sector ranking changes. A separate evaluation on a pinned expanded release would test which mode works best across markets and sectors. Generated briefs need their own checks for evidence support and usefulness.</p>
+    </section>
+
     <section class="system-controls" aria-labelledby="design-controls">
       <h2 id="design-controls">Design decisions and controls</h2>
       <p class="system-status">The table uses the <a href="https://agenticaf.io/framework-overview">AgenticAF Well-Architected Framework</a> to explain how the system handles everyday use and what happens when it reaches a limit.</p>
